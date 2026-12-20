@@ -1,0 +1,340 @@
+Step 1: 
+
+Cleaned data - converted date formating into R supported posix formatting 
+
+Step 2: 
+
+Visualised big picture view of data using 2 groupings: 
+- individual days 
+  - found 3 spikes where days had exceptionally long screen time. 
+  Specifically (DD/MM): 25/09,28/09 27/10
+- as a day of week 
+  - found that Monday, Tuesday and Friday had more screen time in total than the rest of the week, with tuesday being the highest
+  because of those 3 anomalies 
+  
+Step 3: 
+
+Investigate the anomalies 
+on 25/09 
+hours of usage 
+- Whatsapp 2.0167
+- Instagram 1.8833
+- Safari 1.7333
+- Chrome 1.133 
+
+28/09
+- Instagram 3.233
+- Safari 2.467
+- Whatsapp 2.00
+- Chrome 1.48
+
+27/10 
+- Safari 2.95
+- Instagram 2.167
+- Whatsapp 2.15
+- Freefrom 2.06
+- Chrome 1.38
+
+Exceptional use of safari in all cases 
+
+Step 4: 
+
+Investigate main apps used. Definition, > 0.5 hr 
+Found:
+   Brave Browser 1
+   Chrome 4            
+   Clock 5          
+   Firefox 1        
+   Freeform 1
+   Instagram 48 
+   QuickTime Player 1          
+   RStudio 1           
+   Safari 6         
+   WhatsApp 48
+   YouTube 6
+
+Step 5: 
+Investigate Secondary Apps, more than 2 minutes usage 
+
+Amazon 2                           Anki  1                   bowdoin.edu 1
+bowdoin.libguides.com 1        bowdoin.marriagepact.com 1 bowdoin.primo.exlibrisgroup.com 1
+bowdoincollege.qualtrics.com 1                   Brave Browser 1          buwhitelies.nu-tab.com 1 
+calendar.google.com 2                          Camera 7                          Chrome 6
+com.doodle.Doodle-App 1       com.microsoft.Office.Word 1                       Contacts 1
+data.worldhappiness.report 1                           Drive 5                        Facebook 1 
+Fidelity 1     files.worldhappiness.report 1                         Find My 1 
+Finder 2                        Firefox  2                      Freeform 1 
+GitHub 1                Google Calendar 16                    Google Maps 16 
+google.com 24                        GroupMe 2                      Handshake 1
+hsquizbowl.org 1                      kahoot.it 3                       LinkedIn 25
+MAE 1                mail.google.com 1                           Maps 2
+Messages 18                 mrmacmaths.com 1                          Notes 6
+Okta Verify 13                       OneDrive 1                        Outlook 25
+Photos 12               QuickTime Player 1                         RStudio 1
+Shortcuts 1        sideo2025.calicotab.com 1          streaming.swankmp.net 1
+Sydney Health 1           teachformalaysia.org 1                       Terminal 1
+The Bowdoin College App 14                    Voice Memos 1                         Wallet 1
+what3words.com 1                      Wikipedia 1                           Wise 3
+YouTube 20
+
+notable mentions 
+- funny  
+bowdoin marriage pact 
+bowdoin primo exlibris group - analytics site - finding the other malaysian 
+okta verify
+
+- travelling 
+bowdoin app 
+google maps 
+google calendar
+linked in 
+messages 
+wise 
+camera 
+
+less than 2 mins 
+
+                  accounts.google.com                     admissions.hku.hk 
+                                    8                                     1 
+              admissions.law.yale.edu                                Airbnb 
+                                    1                                     1 
+                               Amazon                                Amtrak 
+                                    6                                     8 
+                 amtrakdowneaster.com                          ancestry.com 
+                                    1                                     1 
+                                 Anki                 antaresindustries.com 
+                                    1                                     1 
+                          apda.online                            apnews.com 
+                                    1                                     1 
+                            App Store                  Apple Media Services 
+                                   11                                     1 
+                          Apple Store                             apple.com 
+                                    1                                     2 
+                athletics.bowdoin.edu              AuthenticationServicesUI 
+                                    1                                     1 
+                      backcountry.com                       ballotpedia.org 
+                                    1                                     1 
+                            bates.edu                                  Beli 
+                                    1                                     1 
+                                 BofA                           Booking.com 
+                                   11                                     1 
+                          bowdoin.edu               bowdoin.instructure.com 
+                                   20                                     1 
+                   bowdoin.libcal.com                 bowdoin.libguides.com 
+                                    2                                     2 
+             bowdoin.marriagepact.com       bowdoin.primo.exlibrisgroup.com 
+                                    2                                     1 
+         bowdoincollege.qualtrics.com                          brandeis.edu 
+                                    6                                     2 
+                        Brave Browser                   brunswickboxing.com 
+                                    2                                     1 
+                    brunswicklink.org                      bsoobtransit.org 
+                                    2                                     1 
+               buwhitelies.nu-tab.com                            Calculator 
+                                    2                                    19 
+                       calculator.net                  calendar.bowdoin.edu 
+                                    1                                     1 
+                  calendar.google.com                                Camera 
+                                    5                                    29 
+     campsunshinepumpkinfestivals.org                     cascobaylines.com 
+                                    1                                     1 
+                          chatgpt.com                  christiaanventer.com 
+                                    1                                     1 
+                               Chrome                                 Clock 
+                                   11                                    47 
+      closingthegap.yayasantar.org.my                          coastbus.org 
+                                    2                                     1 
+                      colorsinspo.com                 com.doodle.Doodle-App 
+                                    1                                     1 
+            com.microsoft.Office.Word          com.squareup.payroll.release 
+                                    1                                     1 
+            conseilsport.decathlon.fr                              Contacts 
+                                    1                                    20 
+                    Continuity Camera                             Converter 
+                                    1                                     2 
+           data.worldhappiness.report                         debatedata.io 
+                                    1                                     1 
+                      decathlon.co.uk                          decathlon.fr 
+                                    1                                     1 
+                           desmos.com                            Dictionary 
+                                    1                                     1 
+                              Discord                                  Docs 
+                                    6                                     9 
+                      docs.github.com                           dominos.com 
+                                    1                                     1 
+                                Drive                           eaforms.com 
+                                   37                                     1 
+                       eeas.europa.eu                              Facebook 
+                                    1                                    15 
+                             FaceTime                          FedEx Mobile 
+                                    1                                     2 
+                             Fidelity                                 Files 
+                                    2                                     2 
+          files.worldhappiness.report                               Find My 
+                                    1                                    13 
+                               Finder                               Firefox 
+                                    6                                     3 
+                     fragrancenet.com                              Freeform 
+                                    1                                     2 
+                freemalaysiatoday.com                         GameOverlayUI 
+                                    1                                     1 
+           Genius: Song Lyrics Finder                                GitHub 
+                                    1                                     1 
+                           github.com                   giving.side-out.org 
+                                    1                                     1 
+                                Gmail                                Google 
+                                   27                                     5 
+                      Google Calendar                           Google Maps 
+                                   50                                    46 
+                           google.com                           gpmetro.org 
+                                   52                                     2 
+                                 Grab                        gradsch.hku.hk 
+                                    1                                     1 
+                        greyhound.com                               GroupMe 
+                                    1                                    29 
+                            Handshake                         hannaford.com 
+                                   37                                     2 
+                           harker.org                           hdwhite.org 
+                                    1                                     1 
+                    hopesmalaysia.com                   hopkinsmedicine.org 
+                                    1                                     1 
+                        hotchkiss.org                        hsquizbowl.org 
+                                    1                                     1 
+             id.cloud.umomobility.com                    illiad.bowdoin.edu 
+                                    1                                     1 
+                        imleagues.com                                iMovie 
+                                    2                                     1 
+                        InCallService                     independent.co.uk 
+                                   19                                     1 
+                            Instagram                      iPhone Mirroring 
+                                   50                                     1 
+                         iTunes Store                             kahoot.it 
+                                    3                                     6 
+                kuala-lumpur.diplo.de             laundrytrackerconnect.com 
+                                    1                                     2 
+                         law.yale.edu                   library.bowdoin.edu 
+                                    1                                     1 
+                             LinkedIn                            llbean.com 
+                                   51                                     1 
+                    login.bowdoin.edu                                   MAE 
+                                   10                                     3 
+                                 Mail                       mail.google.com 
+                                    1                                     2 
+                            maine.gov                      make.bowdoin.edu 
+                                    2                                     1 
+                                 Maps                mastercardgiftcard.com 
+                                   13                                     1 
+        memory-well-webapp.vercel.app                  menarafellowship.org 
+                                    1                                     1 
+                             Messages                     microperfumes.com 
+                                   44                                     1 
+                       minecraft.wiki                        mrmacmaths.com 
+                                    1                                     1 
+                                Music                my.clevelandclinic.org 
+                                    2                                     1 
+                        myworkday.com              neverendingfootsteps.com 
+                                    1                                     2 
+                          ngobase.org                                 Notes 
+                                    1                                    30 
+                           nst.com.my                   nvidia.custhelp.com 
+                                    1                                     1 
+                           nypost.com          NYTimes: Breaking World News 
+                                    1                                     2 
+                          Okta Verify                              OneDrive 
+                                   47                                     9 
+                        Onion Browser                  order.mealkeyway.com 
+                                    2                                     1 
+                              Outlook                   p-exp.decathlon.net 
+                                   51                                     1 
+                      p.decathlon.net                                Padlet 
+                                    1                                     1 
+                    passportindex.org                                 Phone 
+                                    1                                    26 
+                          Photo Booth                                Photos 
+                                    1                                    34 
+           Pinterest: Lifestyle Ideas                            Playground 
+                                    1                                     2 
+                           pollev.com                               Preview 
+                                    1                                     3 
+                         Pure Energie                    qr.generatorqr.com 
+                                    2                                     1 
+                              qr.link                               qr71.cn 
+                                    1                                     1 
+                     QuickTime Player                      raisingcanes.com 
+                                    1                                     1 
+                               Reddit          repository.library.washu.edu 
+                                   11                                     1 
+              restaurants.fiveguys.my                           reuters.com 
+                                    1                                     4 
+                  revisionvillage.com                               RStudio 
+                                    1                                     2 
+                               Safari                  screenagersmovie.com 
+                                   52                                     1 
+                          Screenshots                           sealove.com 
+                                   23                                     1 
+                             Settings                                 Setup 
+                                   17                                     2 
+                               Sheets                    shop.greyhound.com 
+                                    1                                     1 
+                            Shortcuts               sideo2025.calicotab.com 
+                                    2                                     1 
+                       skyscanner.com               SoftwareUpdateUIService 
+                                    3                                     1 
+                       sparknotes.com                                 Steam 
+                                    1                                     1 
+                             stm.info                                Stocks 
+                                    1                                     1 
+                stories.uwcsea.edu.sg                      straitstimes.com 
+                                    1                                     1 
+                streaming.swankmp.net                    support.google.com 
+                                    1                                     1 
+                        Sydney Health                           tabroom.com 
+                                    2                                     3 
+                       takethelap.com                                Target 
+                                    2                                     2 
+                                Tasks                  teachformalaysia.org 
+                                   19                                     1 
+                       tedxdirigo.com                              Terminal 
+                                    1                                     1 
+              The Bowdoin College App                           thehill.com 
+                                   42                                     1 
+                           thomas.edu thoughtsthoughtsthoughts.substack.com 
+                                    1                                     1 
+                          timeful.app                               Transit 
+                                    2                                     2 
+       Tripadvisor: Plan & Book Trips                                    TV 
+                                    1                                     1 
+                                 Uber                          unsplash.com 
+                                    5                                     1 
+                      us02web.zoom.us                   User Authentication 
+                                    1                                    22 
+                           usnews.com                  usvotefoundation.org 
+                                    1                                     1 
+                        uwcsea.edu.sg                                 Venmo 
+                                    2                                     1 
+                        video.ibm.com                   Visual Intelligence 
+                                    1                                     2 
+                          Voice Memos                                Wallet 
+                                    2                                    16 
+                    watamiinmaine.com                               Weather 
+                                    1                                    10 
+                          weather.gov                        what3words.com 
+                                    1                                     1 
+                             WhatsApp                             Wikipedia 
+                                   52                                    16 
+                                 Wise                           wmtsbus.org 
+                                   21                                     1 
+        wmtsges.blob.core.windows.net                               Workday 
+                                    2                                     3 
+                worldhappiness.report                wsdc2026.calicotab.com 
+                                    1                                     1 
+               wudc2026.calicotab.com                  yayasansimedarby.com 
+                                    2                                     1 
+                    yayasantar.org.my        Yelp: Food, Services & Reviews 
+                                    1                                     1 
+                              YouTube                               zyn.com 
+                                   39                                     1
+
+step 5: 
+effects of events and exams on my screen time 
+
